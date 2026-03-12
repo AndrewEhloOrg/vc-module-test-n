@@ -1,0 +1,24 @@
+{
+  "TestN": {
+    "blades": {
+      "hello-world": {
+        "title": "Hello world blade"
+      }
+    }
+  },
+  "permissions": {
+    "test-n:access": "Open TestN menu",
+    "test-n:create": "Create TestN related data",
+    "test-n:read": "View TestN related data",
+    "test-n:update": "Update TestN related data",
+    "test-n:delete": "Delete TestN related data"
+  },
+  "settings": {
+    "TestN": {
+      "Enabled": {
+        "title": "TestN Enabled",
+        "description": "TestN Enabled setting"
+      }
+    }
+  }
+}
